@@ -1,46 +1,42 @@
-# Hi, I'm Raghunath 👋
+# Raghunath Chitikina
 
-**Aspiring Data Engineer | Python | SQL | MySQL**
+**Entry-Level Data Engineer | Python · SQL · MySQL · Power BI**
 
-I'm a 2026 B.Tech graduate building practical skills in data engineering, programming, and database systems. I enjoy learning by writing code, solving problems, and creating projects that demonstrate what I understand.
+Computer Science and Engineering graduate (B.Tech, 2026) from SRM Institute of Science and Technology. I am building practical foundations in data engineering through Python, relational databases, data analysis, and project-based learning.
 
-## About Me
+[LinkedIn](https://www.linkedin.com/in/raghunath-ch-0185a5364/) · [Python practice repository](https://github.com/raghunath-engineer/python-practice)
 
-- 🎓 B.Tech graduate (2026)
-- 💻 Focused on developing my skills in Data Engineering
-- 🌱 Currently strengthening my Python, SQL, and database fundamentals
-- 🛠️ Interested in data pipelines, ETL workflows, and working with data
+## Featured work
 
-## Technical Skills
+| Project | What it demonstrates |
+| --- | --- |
+| [SHA-256 Hash Generator](https://github.com/raghunath-engineer/python-practice/blob/main/hashing_sha256.py) | Python command-line utility, UTF-8 encoding, SHA-256 hashing, and hexadecimal output |
+| Notes Saver Application · academic | Python and MySQL integration; create, read, update, and delete operations |
+| Depression Prediction Using Twitter Data · academic | NLP, text preprocessing, and machine-learning classification |
+| Smart Video Surveillance · academic | YOLOv8, OpenCV, and computer-vision fundamentals |
 
-- **Programming:** Python (learning and practicing)
-- **Databases:** SQL, MySQL
-- **Data & Reporting:** Power BI
-- **Tools:** Git, GitHub
+The hashing utility is available in this GitHub portfolio. The academic projects are listed for context; their code is not currently published.
 
-## Projects
+## Technical toolkit
 
-I'm building my portfolio step by step. I'll add projects here as I complete and document them.
+| Area | Skills and tools |
+| --- | --- |
+| Programming & databases | Python, SQL, MySQL, relational databases, CRUD, aggregation |
+| Data analysis & reporting | Pandas, NumPy, Microsoft Excel, Power BI, data visualization |
+| Development workflow | Git, GitHub, VS Code, Jupyter Notebook |
+| Building foundations | ETL concepts, data quality, exception handling, data pipelines |
 
-| Project | Description | Status |
-|---|---|---|
-| Python Practice | Python fundamentals and problem-solving exercises | In progress |
-| SQL Practice | SQL queries and MySQL exercises | In progress |
-| Notes Saver App | A notes application using Python and MySQL CRUD operations | Learning project |
-| YOLOv8 Video Surveillance | Academic project exploring real-time human/object detection and alerts | Academic project |
+## Certificates
 
-## Currently Learning
+- AWS Academy Graduate — AWS Academy Machine Learning Foundations (February 2024)
+- Cisco Networking Academy — Networking Basics (October 2024)
+- Great Learning Academy — Digital Image Processing (February 2024)
 
-- Python programming and problem-solving
-- SQL queries, joins, and database operations
-- Data engineering fundamentals
-- ETL concepts and data pipeline design
-- Git and GitHub workflows
+## Current focus
 
-## Connect
+Strengthening SQL joins and aggregations, Python data transformations, and data pipeline fundamentals. My next portfolio goal is a small end-to-end ETL project with documented data validation and reproducible steps.
 
-- GitHub: [@raghunath-engineer](https://github.com/raghunath-engineer)
+Open to entry-level data engineering, ETL trainee, and data analytics opportunities in India.
 
 ---
-
-*Learning consistently, building projects, and improving one step at a time.*
+*Build, understand, document, and improve.*

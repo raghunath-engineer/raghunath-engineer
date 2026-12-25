@@ -10,12 +10,13 @@ Computer Science and Engineering graduate (B.Tech, 2026) from SRM Institute of S
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Sales Data ETL Pipeline](https://github.com/raghunath-engineer/python-practice/tree/main/projects/sales-etl) · guided, AI-assisted learning | CSV extraction, validation, deduplication, SQLite loading, SQL analytics, and automated tests |
 | [SHA-256 Hash Generator](https://github.com/raghunath-engineer/python-practice/blob/main/hashing_sha256.py) | Python command-line utility, UTF-8 encoding, SHA-256 hashing, and hexadecimal output |
 | Notes Saver Application · academic | Python and MySQL integration; create, read, update, and delete operations |
 | Depression Prediction Using Twitter Data · academic | NLP, text preprocessing, and machine-learning classification |
 | Smart Video Surveillance · academic | YOLOv8, OpenCV, and computer-vision fundamentals |
 
-The hashing utility is available in this GitHub portfolio. The academic projects are listed for context; their code is not currently published.
+The hashing utility and guided ETL learning project are available in this GitHub portfolio. The academic projects are listed for context; their code is not currently published.
 
 ## Technical toolkit
 
@@ -34,7 +35,7 @@ The hashing utility is available in this GitHub portfolio. The academic projects
 
 ## Current focus
 
-Strengthening SQL joins and aggregations, Python data transformations, and data pipeline fundamentals. My next portfolio goal is a small end-to-end ETL project with documented data validation and reproducible steps.
+Strengthening SQL joins and aggregations, Python data transformations, and data pipeline fundamentals. I am working through the documented sales ETL example and practicing how to explain each stage and extend it independently.
 
 Open to entry-level data engineering, ETL trainee, and data analytics opportunities in India.
 
